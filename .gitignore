@@ -1,0 +1,18 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+~$*
+*.tmp
+*.bak
+*.log
+
+# Large or copyright-sensitive source material not intended for public repo
+课程PPT1-10/
+05_原始图片/
+**/05_原始图片/
+*.ppt
+*.pptx
+
